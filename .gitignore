@@ -1,0 +1,29 @@
+
+# Virtual environment
+.venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Secrets and API keys
+.env
+.env.*
+!.env.example
+
+# Datasets and caches
+data/
+.cache/
+
+# Jupyter notebooks cache
+.ipynb_checkpoints/
+
+# Testing cache
+.pytest_cache/
+
+# VS Code settings
+.vscode/
+
+# Saved ML models
+*.pkl
+*.joblib
