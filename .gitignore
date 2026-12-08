@@ -27,3 +27,21 @@ data/
 # Saved ML models
 *.pkl
 *.joblib
+
+# Local environment backup
+requirements-local.txt
+
+# Original dashboard backup
+app.py
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Generated incident reports
+reports/*.json
+reports/*.md
+reports/*.png
+reports/isolation_forest_scores.csv
+reports/service_rankings.csv
+reports/zscore_rankings.csv
+

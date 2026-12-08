@@ -1,0 +1,6 @@
+case,fault,actual_service,predicted_service,workflow_success,tools_success,top1_correct,citation_passed,analysis_status,workflow_status,human_review_required,latency_seconds,error
+re1ob_adservice_cpu_4,cpu,adservice,adservice,True,True,True,True,LLM_ACCEPTED,READY_FOR_HUMAN_REVIEW,True,7.59,
+re1ob_adservice_delay_4,delay,adservice,adservice,True,True,True,True,LLM_ACCEPTED,READY_FOR_HUMAN_REVIEW,True,3.36,
+re1ob_adservice_disk_4,disk,adservice,adservice,True,True,True,True,LLM_ACCEPTED,READY_FOR_HUMAN_REVIEW,True,25.05,
+re1ob_adservice_loss_4,loss,adservice,adservice,True,True,True,True,LLM_WITHHELD,MANUAL_INVESTIGATION_REQUIRED,True,66.5,
+re1ob_adservice_mem_4,mem,adservice,adservice,True,True,True,True,LLM_ACCEPTED,READY_FOR_HUMAN_REVIEW,True,35.17,

@@ -1,0 +1,6 @@
+expected_document,queries,hit1,hit3,mrr,precision3
+cpu_saturation,3,1.0,1.0,1.0,0.7777777777777778
+disk_io_bottleneck,3,1.0,1.0,1.0,1.0
+memory_pressure,3,1.0,1.0,1.0,0.8888888888888888
+network_delay,3,1.0,1.0,1.0,1.0
+network_packet_loss,3,1.0,1.0,1.0,1.0

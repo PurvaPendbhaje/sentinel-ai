@@ -1,0 +1,26 @@
+case,fault,actual_service,predicted_service,actual_rank,top1,top3,reciprocal_rank,status,error
+re1ob_adservice_cpu_4,cpu,adservice,adservice,1,1,1,1.0,success,
+re1ob_adservice_delay_4,delay,adservice,adservice,1,1,1,1.0,success,
+re1ob_adservice_disk_4,disk,adservice,adservice,1,1,1,1.0,success,
+re1ob_adservice_loss_4,loss,adservice,adservice,1,1,1,1.0,success,
+re1ob_adservice_mem_4,mem,adservice,adservice,1,1,1,1.0,success,
+re1ob_cartservice_cpu_4,cpu,cartservice,cartservice,1,1,1,1.0,success,
+re1ob_cartservice_delay_4,delay,cartservice,cartservice,1,1,1,1.0,success,
+re1ob_cartservice_disk_4,disk,cartservice,cartservice,1,1,1,1.0,success,
+re1ob_cartservice_loss_4,loss,cartservice,cartservice,1,1,1,1.0,success,
+re1ob_cartservice_mem_4,mem,cartservice,emailservice,2,0,1,0.5,success,
+re1ob_checkoutservice_cpu_4,cpu,checkoutservice,checkoutservice,1,1,1,1.0,success,
+re1ob_checkoutservice_delay_4,delay,checkoutservice,,0,0,0,0.0,error,Invalid values in normal data
+re1ob_checkoutservice_disk_4,disk,checkoutservice,checkoutservice,1,1,1,1.0,success,
+re1ob_checkoutservice_loss_4,loss,checkoutservice,productcatalogservice,4,0,0,0.25,success,
+re1ob_checkoutservice_mem_4,mem,checkoutservice,checkoutservice,1,1,1,1.0,success,
+re1ob_currencyservice_cpu_4,cpu,currencyservice,currencyservice,1,1,1,1.0,success,
+re1ob_currencyservice_delay_4,delay,currencyservice,checkoutservice,2,0,1,0.5,success,
+re1ob_currencyservice_disk_4,disk,currencyservice,,0,0,0,0.0,error,Invalid values in incident data
+re1ob_currencyservice_loss_4,loss,currencyservice,currencyservice,1,1,1,1.0,success,
+re1ob_currencyservice_mem_4,mem,currencyservice,currencyservice,1,1,1,1.0,success,
+re1ob_productcatalogservice_cpu_4,cpu,productcatalogservice,cartservice,2,0,1,0.5,success,
+re1ob_productcatalogservice_delay_4,delay,productcatalogservice,productcatalogservice,1,1,1,1.0,success,
+re1ob_productcatalogservice_disk_4,disk,productcatalogservice,,0,0,0,0.0,error,Invalid values in normal data
+re1ob_productcatalogservice_loss_4,loss,productcatalogservice,checkoutservice,5,0,0,0.2,success,
+re1ob_productcatalogservice_mem_4,mem,productcatalogservice,productcatalogservice,1,1,1,1.0,success,

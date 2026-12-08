@@ -1,0 +1,16 @@
+query,expected_document,predicted_document,actual_rank,hit1,hit3,reciprocal_rank,precision3,top_score
+Processor utilization stays near maximum,cpu_saturation,cpu_saturation,1,1,1,1.0,1.0,0.5763829350471497
+How can I investigate CPU throttling?,cpu_saturation,cpu_saturation,1,1,1,1.0,1.0,0.5749624967575073
+Computationally expensive tasks are slowing requests,cpu_saturation,cpu_saturation,1,1,1,1.0,0.3333333333333333,0.5258969068527222
+Heap usage grows continuously over time,memory_pressure,memory_pressure,1,1,1,1.0,0.6666666666666666,0.43662306666374207
+Containers restart due to out-of-memory errors,memory_pressure,memory_pressure,1,1,1,1.0,1.0,0.5094457864761353
+Could excessive caching exhaust available RAM?,memory_pressure,memory_pressure,1,1,1,1.0,1.0,0.42397361993789673
+Storage read and write latency has increased,disk_io_bottleneck,disk_io_bottleneck,1,1,1,1.0,1.0,0.6429286003112793
+Disk request queues are growing rapidly,disk_io_bottleneck,disk_io_bottleneck,1,1,1,1.0,1.0,0.6158639192581177
+Excessive logging is causing high I/O wait,disk_io_bottleneck,disk_io_bottleneck,1,1,1,1.0,1.0,0.5202546119689941
+Round-trip time between endpoints has increased,network_delay,network_delay,1,1,1,1.0,1.0,0.4216044843196869
+API communication takes longer than normal,network_delay,network_delay,1,1,1,1.0,1.0,0.4570070505142212
+Network latency is slowing dependent services,network_delay,network_delay,1,1,1,1.0,1.0,0.6939249634742737
+Network interfaces report dropped packets,network_packet_loss,network_packet_loss,1,1,1,1.0,1.0,0.5261263847351074
+Packets require frequent retransmission,network_packet_loss,network_packet_loss,1,1,1,1.0,1.0,0.4980107545852661
+Some network messages fail to reach their destination,network_packet_loss,network_packet_loss,1,1,1,1.0,1.0,0.5049002766609192

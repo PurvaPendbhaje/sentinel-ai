@@ -1,0 +1,12 @@
+case,metric,baseline_value,valid_incident_observations,changed_observations,maximum_absolute_change
+re1ob_adservice_mem_4,frontend-external_error,0.0,300,1,2.0
+re1ob_cartservice_delay_4,emailservice_mem,42098688.0,300,24,180224.0
+re1ob_cartservice_delay_4,frontend_error,0.0,300,3,2.0
+re1ob_cartservice_loss_4,productcatalogservice_latency-50,0.175,300,59,6.135471204177234e-06
+re1ob_cartservice_loss_4,productcatalogservice_latency-90,0.235,300,66,1.1043848167552328e-05
+re1ob_cartservice_mem_4,frontend_error,0.0,300,1,2.0
+re1ob_checkoutservice_delay_4,frontend-external_error,0.0,300,3,2.0
+re1ob_currencyservice_delay_4,recommendationservice_mem,45559808.0,300,13,4096.0
+re1ob_currencyservice_delay_4,frontend-external_error,0.0,300,1,2.0
+re1ob_productcatalogservice_cpu_4,frontend_error,0.0,300,38,74.447
+re1ob_productcatalogservice_loss_4,frontend-external_error,0.0,300,1,2.0
